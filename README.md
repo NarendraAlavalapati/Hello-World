@@ -11,7 +11,7 @@
 
  <h1 align="center"style="bold">🌐 Connect With Me: </h1>
 
- Linkdin:www.linkedin.com/in/narendra-reddy-alavalapati-009b90364
+ Linkdin:www.linkedin.com/in/narendraalavalapati
 
 <h1 align="center"style="bold">💻 Tech Stack: </h1>
 
